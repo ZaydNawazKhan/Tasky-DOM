@@ -1,0 +1,114 @@
+* {
+    margin: 0px;
+    border: none;
+    padding: 0px;
+}
+
+
+
+
+body {
+    background-image: url(background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+
+}
+
+#container {
+    border-radius: 10px;
+    width: 500px;
+    height: 550px;
+    background-color: rgba(50, 40, 52, 0.47);
+    display: flex;
+    flex-direction: column;
+
+}
+
+#addTask {
+    padding-top: 20px;
+    padding-left: 20px;
+
+}
+
+#text {
+    background-color: rgba(28, 28, 28, 0.715);
+    border: none;
+    border-radius: 10px;
+    width: 400px;
+    height: 40px;
+    color: aliceblue;
+}
+
+#addBtn {
+    border: none;
+    border-radius: 30px;
+    background-color: rgba(28, 28, 28, 0.715);
+    color: aliceblue;
+    width: 45px;
+    height: 35px;
+    margin-inline: 10px;
+}
+
+#addBtn:hover {
+    background-color: rgb(24, 24, 24);
+}
+
+#task {
+    font-weight: thin;
+    font-size: 15px;
+    padding-top: 30px;
+    padding-left: 20px;
+    border: none;
+}
+
+#taskList {
+    border: none;
+    border-radius: 10px;
+    background-color: C;
+    width: 400px;
+    margin: 20px;
+    padding: 10px;
+    padding-bottom: 80px;
+    padding-right: 50px;
+    max-height: 300px;/* limit height */
+    overflow-y: auto;/* enable scroll */
+    scrollbar-width: none;/*hides scroll bar */
+    flex: 1;/* takes remaining space */
+}
+
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    background-color: rgba(0, 0, 0, 0.304);
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+.completed{
+    text-decoration: line-through;
+}
+
+li:hover {
+    background-color: rgba(0, 0, 0, 0.493);
+}
+
+#task-list button {
+    background-color: rgba(90, 2, 23, 0.526);
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#task-list button:hover {
+    background-color: rgb(136, 0, 32);
+}
